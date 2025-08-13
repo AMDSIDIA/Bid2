@@ -1,0 +1,14 @@
+
+[client]
+showSidebarNavigation = false
+
+[theme]
+base="light"
+font="monospace"
+
+[server]
+fileWatcherType = "none"
+
+
+
+

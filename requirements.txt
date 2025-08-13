@@ -1,0 +1,7 @@
+mysql-connector-python~=8.2.0
+streamlit~=1.31.1
+pandas~=2.0.3
+pycountry~=22.3.5
+streamlit-authenticator==0.3.2
+streamlit-lottie
+streamlit_autorefresh
